@@ -3,16 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#f4f2ec" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0e1517" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#E8E8E5">
   <title>HOMIA | Servicios y mantenimiento para tu hogar en Santa Catarina</title>
-  <meta name="description" content="HOMIA te ayuda a conectar con soluciones de plomería, electricidad, limpieza y mantenimiento para tu hogar en Santa Catarina, Nuevo León.">
+  <meta name="description" content="HOMIA coordina soluciones de plomería, electricidad, limpieza y mantenimiento para tu hogar en Santa Catarina y el área metropolitana de Monterrey, N.L.">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://gamezun.github.io/homia/">
   <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="HOMIA | Las soluciones de tu hogar, en un solo lugar">
-  <meta property="og:description" content="Servicios y mantenimiento para tu hogar en Santa Catarina, Nuevo León.">
+  <meta property="og:title" content="HOMIA | Tu hogar, en buenas manos">
+  <meta property="og:description" content="Servicios y mantenimiento para tu hogar en Santa Catarina y el área metropolitana de Monterrey.">
   <meta property="og:url" content="https://gamezun.github.io/homia/">
   <link rel="stylesheet" href="css/styles.css">
   <script type="application/ld+json">
@@ -21,126 +20,145 @@
     "@type":"HomeAndConstructionBusiness",
     "name":"HOMIA",
     "description":"Coordinación de servicios y mantenimiento para el hogar.",
-    "areaServed":{"@type":"City","name":"Santa Catarina, Nuevo León, México"},
+    "areaServed":[{"@type":"City","name":"Santa Catarina, Nuevo León, México"},{"@type":"AdministrativeArea","name":"Área metropolitana de Monterrey, Nuevo León, México"}],
     "url":"https://gamezun.github.io/homia/"
   }
   </script>
 </head>
 <body>
   <a class="skip" href="#servicios">Saltar al contenido</a>
+
   <header class="site-header">
-    <div class="wrap site-header__inner">
-      <a class="brand" href="#inicio" aria-label="HOMIA, inicio">HOM<span>IA</span></a>
-      <span class="chip">Santa Catarina, N.L.</span>
+    <div class="container site-header__inner">
+      <a class="logo" href="#inicio" aria-label="HOMIA, inicio"><svg class="mark " viewBox="0 0 32 32" aria-hidden="true"><rect class="mark__pillar" x="6" y="5" width="5" height="22"/><rect class="mark__pillar" x="21" y="5" width="5" height="22"/><rect class="mark__bridge" x="13" y="14" width="6" height="4"/></svg><span>HOMIA</span></a>
+      <nav class="nav" id="menu" aria-label="Principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#cobertura">Cobertura</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a class="btn btn--primary btn--sm" href="#contacto" data-request="">Solicitar servicio</a>
+      <button class="nav-toggle" type="button" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><span></span><span></span></button>
     </div>
   </header>
 
   <main>
-    <section class="hero wrap" id="inicio">
-      <div class="hero__card">
-        <span class="badge">HOMIA BETA</span>
-        <h1>Las soluciones de tu hogar, en un solo lugar.</h1>
-        <p>Te ayudamos a encontrar y coordinar servicios para el hogar. Un solo punto de contacto para empezar a resolver lo que necesitas.</p>
-        <div class="actions">
-          <a class="btn btn--light" href="#servicios">Conoce los servicios</a>
-          <a class="btn btn--glass" href="#como-funciona">Cómo funciona</a>
+    <section class="hero" id="inicio">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow">Santa Catarina y Área Metropolitana</p>
+          <h1>Tu hogar, en buenas manos.</h1>
+          <p class="lead">Coordinamos profesionales para el hogar en un solo lugar: plomería, electricidad, limpieza y mantenimiento. Tú cuentas qué necesitas; nosotros damos seguimiento.</p>
+          <div class="actions">
+            <a class="btn btn--primary" href="#contacto" data-request="">Solicitar servicio</a>
+            <a class="btn btn--ghost" href="#servicios">Ver servicios</a>
+          </div>
+          <p class="beta"><span class="badge">Beta</span> La disponibilidad se confirma según ubicación y tipo de trabajo.</p>
+        </div>
+        <div class="hero__frame" aria-hidden="true">
+          <svg class="mark hero__mark" viewBox="0 0 32 32" aria-hidden="true"><rect class="mark__pillar" x="6" y="5" width="5" height="22"/><rect class="mark__pillar" x="21" y="5" width="5" height="22"/><rect class="mark__bridge" x="13" y="14" width="6" height="4"/></svg>
+          <ul class="hero__chips"><li>Plomería</li><li>Electricidad</li><li>Limpieza</li><li>Mantenimiento general</li><li>Conservación de propiedades</li></ul>
         </div>
       </div>
     </section>
 
-    <section class="section wrap" id="servicios">
-      <div class="section__head">
-        <h2>Un contacto para distintas necesidades</h2>
-        <p>Estamos preparando una red de profesionales para atender necesidades comunes de hogares y propiedades en Santa Catarina.</p>
-      </div>
-      <ul class="services">
-        <li class="service">
-          <span class="service__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 01-12 0c0-4.500 6-11 6-11z"/></svg></span>
+    <section class="section section--white" id="servicios">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Qué coordinamos</p>
+          <h2>Un contacto para cada necesidad del hogar.</h2>
+        </div>
+        <ul class="cards">
+        <li class="card">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 01-12 0c0-4.5 6-11 6-11z"/></svg>
           <h3>Plomería</h3>
           <p>Apoyo para fugas, instalaciones y reparaciones hidráulicas.</p>
-          <span class="btn is-soon" data-request="plomería">Próximamente</span>
+          <a class="card__link" href="#contacto" data-request="plomería">Solicitar</a>
         </li>
-        <li class="service">
-          <span class="service__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></span>
+        <li class="card">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>
           <h3>Electricidad</h3>
           <p>Atención de instalaciones y problemas eléctricos residenciales.</p>
-          <span class="btn is-soon" data-request="electricidad">Próximamente</span>
+          <a class="card__link" href="#contacto" data-request="electricidad">Solicitar</a>
         </li>
-        <li class="service">
-          <span class="service__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.200 1.800L12 17l-1.800-5.200L5 10l5.200-1.800zM19 16l.8 2.200L22 19l-2.200.8L19 22l-.8-2.200L16 19l2.200-.8z"/></svg></span>
+        <li class="card">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></svg>
           <h3>Limpieza</h3>
           <p>Opciones de limpieza para hogares y espacios habitacionales.</p>
-          <span class="btn is-soon" data-request="limpieza">Próximamente</span>
+          <a class="card__link" href="#contacto" data-request="limpieza">Solicitar</a>
         </li>
-        <li class="service">
-          <span class="service__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6.5a4 4 0 005 5L10 21a2.1 2.1 0 01-3-3zM14.500 6.500l3-3"/></svg></span>
+        <li class="card">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 00-5.4 5.1L3.5 17.2a1.8 1.8 0 002.6 2.6l5.8-5.8a4 4 0 005.1-5.4l-2.4 2.4-2.1-.5-.5-2.1z"/></svg>
           <h3>Mantenimiento general</h3>
           <p>Ayuda para identificar y coordinar trabajos de mantenimiento.</p>
-          <span class="btn is-soon" data-request="mantenimiento general">Próximamente</span>
+          <a class="card__link" href="#contacto" data-request="mantenimiento general">Solicitar</a>
         </li>
-        <li class="service">
-          <span class="service__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4h9v17M14 9h5v12M9 8h1M9 12h1M9 16h1M3 21h18"/></svg></span>
-          <h3>Servicios para propiedades</h3>
-          <p>Coordinación de necesidades de mantenimiento en departamentos y viviendas.</p>
-          <span class="btn is-soon" data-request="servicios para mi propiedad">Próximamente</span>
+        <li class="card">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8M5 10v10h14V10M10 20v-6h4v6"/></svg>
+          <h3>Conservación de propiedades</h3>
+          <p>Coordinación de mantenimiento preventivo y correctivo en departamentos y viviendas.</p>
+          <a class="card__link" href="#contacto" data-request="conservación de mi propiedad">Solicitar</a>
         </li>
-        <li class="service">
-          <span class="service__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
-          <h3>Más soluciones</h3>
-          <p>Estamos evaluando nuevas categorías según las necesidades de la comunidad.</p>
-          <span class="btn is-soon" data-request="otra necesidad">Próximamente</span>
-        </li>
-      </ul>
-    </section>
-
-    <section class="section wrap" id="como-funciona">
-      <div class="section__head">
-        <h2>De la necesidad a la solución</h2>
-        <p>La idea de HOMIA es quitarle complicaciones al proceso de encontrar y coordinar ayuda.</p>
+        </ul>
       </div>
-      <ol class="steps">
-        <li class="step"><h3>Cuéntanos qué necesitas</h3><p>Describe el problema y dónde se requiere el servicio.</p></li>
-        <li class="step"><h3>Revisamos opciones</h3><p>Buscamos disponibilidad y una alternativa adecuada para tu solicitud.</p></li>
-        <li class="step"><h3>Coordinamos la atención</h3><p>Te mantenemos informado sobre el proceso y el seguimiento.</p></li>
-      </ol>
     </section>
 
-    <section class="section wrap">
-      <div class="promise">
-        <div>
-          <h2>Menos vueltas para encontrar ayuda</h2>
-          <p>Creemos que conseguir un servicio para el hogar debería ser más claro, práctico y confiable.</p>
+    <section class="section section--dark" id="como-funciona">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Cómo funciona</p>
+          <h2>De la necesidad a la solución.</h2>
         </div>
-        <p class="promise__note">HOMIA está en etapa beta. La disponibilidad de cada servicio se confirma según la ubicación, el tipo de trabajo y la disponibilidad de profesionales.</p>
+        <ol class="steps">
+          <li><span class="steps__n" aria-hidden="true">01</span><h3>Nos cuentas qué necesitas.</h3><p>Describe el problema y dónde se requiere el servicio.</p></li>
+          <li><span class="steps__n" aria-hidden="true">02</span><h3>Coordinamos al profesional ideal.</h3><p>Revisamos disponibilidad y una alternativa adecuada para tu solicitud.</p></li>
+          <li><span class="steps__n" aria-hidden="true">03</span><h3>Damos seguimiento hasta resolverlo.</h3><p>Te mantenemos informado durante todo el proceso.</p></li>
+        </ol>
       </div>
     </section>
 
-    <section class="section wrap" id="contacto">
-      <div class="contact__box">
-        <h2 data-soon-note>HOMIA está comenzando</h2>
-        <h2 data-live-note hidden>Cuéntanos qué necesitas</h2>
-        <p data-soon-note>Estamos habilitando nuestros canales de atención. Muy pronto podrás solicitar tu servicio desde aquí.</p>
-        <p data-live-note hidden>Escríbenos por WhatsApp y te ayudamos a revisar opciones. La disponibilidad se confirma según tu ubicación y el tipo de trabajo.</p>
-        <span class="btn is-soon" data-request="" data-live="Solicitar por WhatsApp">Próximamente</span>
+    <section class="section section--ivory" id="cobertura">
+      <div class="container coverage">
+        <div>
+          <p class="eyebrow">Cobertura</p>
+          <h2>Santa Catarina y el área metropolitana de Monterrey.</h2>
+        </div>
+        <p>HOMIA está en etapa beta. Estamos preparando nuestra red de profesionales, y la disponibilidad de cada servicio se confirma según la ubicación, el tipo de trabajo y la disponibilidad del momento.</p>
+      </div>
+    </section>
+
+    <section class="section section--ivory section--ruled" id="contacto">
+      <div class="container cta">
+        <div>
+          <h2 data-soon>HOMIA está comenzando.</h2>
+          <h2 data-live hidden>Cuéntanos qué necesitas.</h2>
+          <p data-soon>Estamos habilitando nuestros canales de atención. Muy pronto podrás solicitar tu servicio desde aquí.</p>
+          <p data-live hidden>Escríbenos por WhatsApp y te ayudamos a revisar opciones para tu hogar.</p>
+        </div>
+        <a class="btn btn--primary" href="#contacto" data-request="" data-live hidden>Solicitar por WhatsApp</a>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap site-footer__inner">
-      <strong>HOMIA</strong>
-      <span>Tu hogar, en buenas manos.</span>
+    <div class="container site-footer__grid">
+      <div>
+        <a class="logo logo--light" href="#inicio" aria-label="HOMIA, inicio"><svg class="mark " viewBox="0 0 32 32" aria-hidden="true"><rect class="mark__pillar" x="6" y="5" width="5" height="22"/><rect class="mark__pillar" x="21" y="5" width="5" height="22"/><rect class="mark__bridge" x="13" y="14" width="6" height="4"/></svg><span>HOMIA</span></a>
+        <p class="site-footer__tag">Tu hogar, en buenas manos.</p>
+      </div>
+      <nav class="site-footer__links" aria-label="Enlaces del sitio">
+        <a href="#servicios">Servicios</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#cobertura">Cobertura</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <p>Monterrey / Santa Catarina, N.L.</p>
+    </div>
+    <div class="container site-footer__bottom">
       <span>© 2026 HOMIA · Sitio beta</span>
       <span class="site-footer__credit">Diseñado y desarrollado por <a href="https://gamezun.github.io/Gamez.web/" target="_blank" rel="noopener noreferrer">GMC Digital Solutions</a></span>
     </div>
   </footer>
-
-  <nav class="tabbar" aria-label="Secciones">
-    <a class="tab" href="#inicio" aria-current="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8M5 10v10h14V10"/></svg><span>Inicio</span></a>
-    <a class="tab" href="#servicios"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6.5a4 4 0 005 5L10 21a2.1 2.1 0 01-3-3zM14.5 6.5l3-3"/></svg><span>Servicios</span></a>
-    <a class="tab" href="#como-funciona"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6h14M5 12h14M5 18h9"/></svg><span>Pasos</span></a>
-    <a class="tab" href="#contacto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H8l-4 4z"/></svg><span>Contacto</span></a>
-  </nav>
   <script src="js/config.js"></script>
   <script src="js/app.js"></script>
 </body>
