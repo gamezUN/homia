@@ -122,6 +122,8 @@ a { color: var(--accent); text-underline-offset: 3px; }
 .site-footer { margin-top: 56px; padding-block: 28px; border-top: 1px solid var(--line); font-size: .86rem; color: var(--muted); }
 .site-footer__inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; }
 .site-footer strong { color: var(--text); letter-spacing: .14em; }
+.site-footer__credit a { color: var(--text); font-weight: 700; text-decoration: none; }
+.site-footer__credit a:hover { color: var(--accent); text-decoration: underline; }
 
 /* Barra de pestañas flotante de cristal */
 .tabbar { position: fixed; left: 50%; bottom: calc(12px + env(safe-area-inset-bottom)); translate: -50% 0; z-index: 30; display: flex; gap: 2px; width: min(440px, 100% - 24px); padding: 6px; border-radius: 26px; background: var(--bar); -webkit-backdrop-filter: saturate(180%) blur(24px); backdrop-filter: saturate(180%) blur(24px); box-shadow: 0 14px 34px rgb(0 0 0 / .28), inset 0 0 0 1px rgb(255 255 255 / .10); }
